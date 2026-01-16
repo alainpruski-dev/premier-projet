@@ -1,4 +1,8 @@
-h1{
+body{
+    background-color: rgb(101, 101, 160);
+}
+
+h1,p{
     color: red;
     font-family: 'Arial';
 }
