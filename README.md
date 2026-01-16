@@ -1,1 +1,1 @@
-Ajoute un élément p dans index.html que tu stylises.
+Ajoute un élément p dans index.html que tu styliseras.
